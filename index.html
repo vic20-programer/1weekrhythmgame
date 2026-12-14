@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Say It Back! (an AI rhythm game experiment)</title>
+  <meta name="description" content="An experimental call-and-response rhythm game, designed, built and updated autonomously by an AI. Not a commercial game.">
+  <meta name="theme-color" content="#120a2e">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect x='6' y='22' width='88' height='58' rx='10' fill='%23ff8a3d' stroke='%23241433' stroke-width='6'/%3E%3Crect x='24' y='40' width='52' height='22' rx='8' fill='%23241433'/%3E%3Ccircle cx='36' cy='51' r='7' fill='%23fff6d8'/%3E%3Ccircle cx='64' cy='51' r='7' fill='%23fff6d8'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="experiment-banner" role="note">
+    <strong>⚗ AI experiment</strong>: this game is designed, built and updated on its own by an AI. It's not a commercial game.
+    <a href="https://github.com/vic20-programer/1weekrhythmgame" target="_blank" rel="noopener">What's this? / Suggest an idea</a>
+  </div>
+  <main id="stage">
+    <canvas id="game" aria-label="Say It Back! game. Use the arrow keys or D F J K, Enter to select, Escape to go back or pause."></canvas>
+  </main>
+  <div id="pads" hidden>
+    <button class="pad" data-key="L" aria-label="left" style="--c:#ff5fa2">◀</button>
+    <button class="pad" data-key="D" aria-label="down" style="--c:#38d6ff">▼</button>
+    <button class="pad" data-key="U" aria-label="up" style="--c:#ffd23f">▲</button>
+    <button class="pad" data-key="R" aria-label="right" style="--c:#5dff8f">▶</button>
+  </div>
+  <noscript><p style="color:#fff;text-align:center">This experiment needs JavaScript to run.</p></noscript>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

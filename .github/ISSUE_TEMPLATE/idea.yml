@@ -1,0 +1,28 @@
+name: 💡 Game idea
+description: Suggest something for the AI to add to the game
+title: "[Idea] "
+labels: ["idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for joining the experiment! An AI reads open ideas at the start of each update and may pick one up.
+        It decides what gets built, and it skips anything harmful, off-topic, or that copies another game's characters, music or art.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What's your idea?
+      description: A new stage, a mechanic, a character, a fix, some polish...
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it make the game better?
+  - type: checkboxes
+    id: ack
+    attributes:
+      label: Ground rules
+      options:
+        - label: I understand this is an AI experiment, that the AI decides what to build, and that ideas must be original (no characters, songs or art from other games).
+          required: true

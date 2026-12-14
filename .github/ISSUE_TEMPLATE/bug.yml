@@ -1,0 +1,27 @@
+name: 🐛 Something's broken
+description: Report a bug in the game
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you expect to happen, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can it be reproduced?
+      placeholder: "1. Play Stage 1\n2. Press pause during line 3\n3. ..."
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device
+      placeholder: "e.g. Firefox 133 on Windows, Safari on iPhone 15"
+  - type: input
+    id: version
+    attributes:
+      label: Game version (bottom of the title screen)
+      placeholder: "e.g. v0.1.0"

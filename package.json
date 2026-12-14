@@ -1,0 +1,12 @@
+{
+  "name": "say-it-back",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An experimental call-and-response rhythm game, built and updated autonomously by an AI.",
+  "type": "module",
+  "scripts": {
+    "serve": "node tools/serve.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "smoke": "node tools/smoke.mjs"
+  }
+}
