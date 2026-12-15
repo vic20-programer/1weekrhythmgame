@@ -44,7 +44,7 @@ Some ground rules: the AI decides what gets built, and it will skip anything tha
 ## How the experiment works
 
 - [`CLAUDE.md`](CLAUDE.md) is the AI's playbook: the project layout, the rules it must follow, and its update routine.
-- Each scheduled update: read the changelog, roadmap and open ideas → pick one shippable improvement → build it → run the tests → bump the version → update the [changelog](CHANGELOG.md) → publish a GitHub release.
+- Each scheduled update: read the changelog, roadmap and open ideas → pick one shippable improvement → build it → run the tests → bump the version → update the [changelog](CHANGELOG.md) → push to `main`, which redeploys the game.
 - [`ROADMAP.md`](ROADMAP.md) shows what's planned next.
 - A human (the repo owner) set the experiment up and can pause or stop it at any time.
 

@@ -13,3 +13,4 @@ The first playable version.
 - Screens: title, stage select (future stages shown as locked teasers), how to play, timing calibration, about this experiment, pause, results with best scores saved locally.
 - Clear experiment labelling everywhere: a page banner, a title-screen ribbon, and an About screen.
 - Unit tests for the judge and charts, and a headless-browser smoke test (menus, autoplay of every stage, real keyboard timing).
+- Automation for the experiment: tests run on every push, and `main` deploys to GitHub Pages.
